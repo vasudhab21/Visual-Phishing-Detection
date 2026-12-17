@@ -1,0 +1,24 @@
+# Claude local configuration
+.claude/
+
+# Cached models and OCR data
+cache/
+
+# Dataset and local corpus
+data/
+
+# Generated artifacts and model outputs
+artifacts/
+
+# macOS archive metadata
+__MACOSX/
+
+# Logs
+*.log
+
+# All Python virtual environments
+.venv/
+**/.venv/
+venv/
+**/venv/
+backend_env/

@@ -1,0 +1,12 @@
+# Runtime dependencies for the pipeline, the experiment scripts and the web UI.
+numpy>=1.26
+opencv-python-headless>=4.9
+scikit-learn>=1.4
+matplotlib>=3.8
+pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+flask>=3.0
+pytesseract>=0.3   # text channel; ALSO install the Tesseract program (see README_regionphish.md)
+# optional
+# pyarrow pandas (only for the Phish360 parquet loader)
